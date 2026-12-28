@@ -1,0 +1,18 @@
+{
+ "cmd": [
+  "/home/claude/build/xtools/oxilean/target/release/oxilean-verify",
+  "--quiet",
+  "--limits",
+  "corpus",
+  "--json",
+  "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/evidence/S4/oxilean-report.json",
+  "/home/claude/build/solver.export"
+ ],
+ "exit": 1,
+ "wall_s": 9.81,
+ "peak_tree_rss_kib": 487824,
+ "killed_reason": null,
+ "timeout_s": 7200.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

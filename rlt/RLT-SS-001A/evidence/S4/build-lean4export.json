@@ -1,0 +1,13 @@
+{
+ "cmd": [
+  "lake",
+  "build"
+ ],
+ "exit": 0,
+ "wall_s": 14.35,
+ "peak_tree_rss_kib": 1543840,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

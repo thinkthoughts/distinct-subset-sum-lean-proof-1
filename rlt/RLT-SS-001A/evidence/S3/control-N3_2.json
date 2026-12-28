@@ -1,0 +1,16 @@
+{
+ "cmd": [
+  "lake",
+  "env",
+  "lean",
+  "-DwarningAsError=true",
+  "/home/claude/build/controls/N3_2/DistinctSums.lean"
+ ],
+ "exit": 1,
+ "wall_s": 91.71,
+ "peak_tree_rss_kib": 4922292,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

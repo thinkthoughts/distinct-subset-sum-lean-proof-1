@@ -1,0 +1,24 @@
+/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean:10:12: warning: `String.trim` has been deprecated: Use `String.trimAscii` instead
+
+Note: The updated constant has a different type:
+  String → String.Slice
+instead of
+  String → String
+/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean:13:25: warning: `String.trim` has been deprecated: Use `String.trimAscii` instead
+
+Note: The updated constant has a different type:
+  String → String.Slice
+instead of
+  String → String
+3313224	7265521790
+4551206	6021479066
+none	5929997287
+none	5828935479
+2460150	6295849054
+12718893	6862101583
+none	6360904803
+none	6271035124
+14836921	6437067682
+7607101	6015968616
+none	6069694336
+none	6140817057

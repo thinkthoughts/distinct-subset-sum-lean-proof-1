@@ -1,0 +1,15 @@
+{
+ "cmd": [
+  "cargo",
+  "build",
+  "--release",
+  "--locked"
+ ],
+ "exit": 0,
+ "wall_s": 19.64,
+ "peak_tree_rss_kib": 525156,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

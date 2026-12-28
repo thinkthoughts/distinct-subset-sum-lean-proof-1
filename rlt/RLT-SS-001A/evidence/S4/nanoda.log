@@ -1,0 +1,8 @@
+
+thread 'thread_0' (5734) panicked at src/quot.rs:118:17:
+cannot add Quot; improperly formed `Eq` type := Quot 
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'thread_1' (5735) panicked at src/quot.rs:153:9:
+expected earlier quotient primitive Quot.mk when checking Quot.lift
+exit=101

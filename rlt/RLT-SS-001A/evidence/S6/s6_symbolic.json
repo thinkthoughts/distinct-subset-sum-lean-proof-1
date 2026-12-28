@@ -1,0 +1,87 @@
+{
+ "method": "For all reals n>=0, E>=0, m, j, h, l with",
+ "H_interval": [
+  "524111/625000",
+  "1677161/2000000"
+ ],
+ "log2_3_upper": "317/200",
+ "rows": {
+  "0 m*log2 3": {
+   "steps": [
+    "m->upper"
+   ],
+   "coef_n_max": "37313753/100000000",
+   "coef_n_float": 0.37313753,
+   "coef_E_max": "0",
+   "const_max": "0",
+   "holds": true,
+   "n_margin": 0.05970047
+  },
+  "1 2h": {
+   "steps": [
+    "h->upper",
+    "m->upper"
+   ],
+   "coef_n_max": "197416944149/500000000000",
+   "coef_n_float": 0.394833888298,
+   "coef_E_max": "2",
+   "const_max": "0",
+   "holds": true,
+   "n_margin": 0.038004111702
+  },
+  "2 m+h": {
+   "steps": [
+    "h->upper",
+    "m->upper"
+   ],
+   "coef_n_max": "432834944149/1000000000000",
+   "coef_n_float": 0.432834944149,
+   "coef_E_max": "1",
+   "const_max": "0",
+   "holds": true,
+   "n_margin": 3.055851e-06
+  },
+  "3 (m+l)/2+1": {
+   "steps": [
+    "l->upper",
+    "h->upper",
+    "j->upper",
+    "m->upper"
+   ],
+   "coef_n_max": "1260508968149/4000000000000",
+   "coef_n_float": 0.31512724203725,
+   "coef_E_max": "1/4",
+   "const_max": "1",
+   "holds": true,
+   "n_margin": 0.11771075796275
+  },
+  "4 m/2+j+(n-m-l)/2+1": {
+   "steps": [
+    "l->lower",
+    "h->lower",
+    "j->upper",
+    "m->upper"
+   ],
+   "coef_n_max": "457092440801/1250000000000",
+   "coef_n_float": 0.3656739526408,
+   "coef_E_max": "1/4",
+   "const_max": "3/2",
+   "holds": true,
+   "n_margin": 0.0671640473592
+  },
+  "5 (n+j-h)/2+2": {
+   "steps": [
+    "h->lower",
+    "j->upper",
+    "m->lower"
+   ],
+   "coef_n_max": "270523675801/625000000000",
+   "coef_n_float": 0.4328378812816,
+   "coef_E_max": "1/2",
+   "const_max": "9141161/4000000",
+   "holds": true,
+   "n_margin": 1.187184e-07
+  }
+ },
+ "all_hold": true
+}

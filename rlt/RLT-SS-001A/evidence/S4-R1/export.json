@@ -1,0 +1,14 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "lake env /home/claude/build/xtools/lean4export/.lake/build/bin/lean4export DistinctSums Arithmetic -- Eq   DistinctSums.Executable.solve_draft_spec DistinctSums.Executable.solve_draft_counted_exponential   DistinctSums.Executable.BitRAM.run_draft_ram_value DistinctSums.Executable.BitRAM.run_draft_ram_charges   DistinctSums.Executable.BitRAM.draft_accounts_eq DistinctSums.exponent_budget DistinctSums.rounded_stage_budget   DistinctSums.Executable.BitRAM.Arithmetic.karatsuba_correct   DistinctSums.Executable.BitRAM.Arithmetic.newton_quot_rem_correct > /home/claude/build/solver.eqfirst.export"
+ ],
+ "exit": 0,
+ "wall_s": 14.83,
+ "peak_tree_rss_kib": 3643608,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

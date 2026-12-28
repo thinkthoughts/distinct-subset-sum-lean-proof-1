@@ -1,0 +1,17 @@
+{
+ "cmd": [
+  "cargo",
+  "build",
+  "--release",
+  "--locked",
+  "-p",
+  "oxilean-verify"
+ ],
+ "exit": 0,
+ "wall_s": 31.44,
+ "peak_tree_rss_kib": 1294716,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

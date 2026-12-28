@@ -1,0 +1,339 @@
+{
+ "noop": {
+  "cmd": [
+   "lake",
+   "env",
+   "lean",
+   "--run",
+   "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Noop.lean"
+  ],
+  "exit": 0,
+  "wall_s": 2.77,
+  "peak_tree_rss_kib": 3569572,
+  "killed_reason": null,
+  "timeout_s": 300.0,
+  "cap_kib": null,
+  "baseline_kib": 0
+ },
+ "runs": [
+  {
+   "tag": "SI-4",
+   "n": 4,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-4.txt"
+    ],
+    "exit": 0,
+    "wall_s": 2.77,
+    "peak_tree_rss_kib": 3569684,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 800,
+    "total": 800,
+    "agree": 800,
+    "disagree": []
+   },
+   "eval_seconds": 0.026359348,
+   "queries_per_s": 30349.764
+  },
+  {
+   "tag": "RD-4",
+   "n": 4,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/RD-4.txt"
+    ],
+    "exit": 0,
+    "wall_s": 2.77,
+    "peak_tree_rss_kib": 3568876,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 800,
+    "total": 800,
+    "agree": 800,
+    "disagree": []
+   },
+   "eval_seconds": 0.025799567,
+   "queries_per_s": 31008.272
+  },
+  {
+   "tag": "SI-16",
+   "n": 16,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-16.txt"
+    ],
+    "exit": 1,
+    "wall_s": 3.02,
+    "peak_tree_rss_kib": 3567928,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 0,
+    "total": 12,
+    "agree": 0,
+    "disagree": []
+   },
+   "eval_seconds": 0.0,
+   "queries_per_s": null
+  },
+  {
+   "tag": "RD-16",
+   "n": 16,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/RD-16.txt"
+    ],
+    "exit": 1,
+    "wall_s": 3.02,
+    "peak_tree_rss_kib": 3563556,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 0,
+    "total": 12,
+    "agree": 0,
+    "disagree": []
+   },
+   "eval_seconds": 0.0,
+   "queries_per_s": null
+  },
+  {
+   "tag": "SI-17",
+   "n": 17,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-17.txt"
+    ],
+    "exit": 0,
+    "wall_s": 13.08,
+    "peak_tree_rss_kib": 3594024,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 10.283218533,
+   "queries_per_s": 1.167
+  },
+  {
+   "tag": "RD-17",
+   "n": 17,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/RD-17.txt"
+    ],
+    "exit": 0,
+    "wall_s": 41.23,
+    "peak_tree_rss_kib": 3596716,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 38.471906306,
+   "queries_per_s": 0.312
+  },
+  {
+   "tag": "SI-20",
+   "n": 20,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-20.txt"
+    ],
+    "exit": 0,
+    "wall_s": 14.58,
+    "peak_tree_rss_kib": 3597260,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 11.680938774,
+   "queries_per_s": 1.027
+  },
+  {
+   "tag": "RD-20",
+   "n": 20,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/RD-20.txt"
+    ],
+    "exit": 0,
+    "wall_s": 40.73,
+    "peak_tree_rss_kib": 3601788,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 37.918631916,
+   "queries_per_s": 0.316
+  },
+  {
+   "tag": "SI-24",
+   "n": 24,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-24.txt"
+    ],
+    "exit": 0,
+    "wall_s": 28.94,
+    "peak_tree_rss_kib": 3580004,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 21.161627342,
+   "queries_per_s": 0.567
+  },
+  {
+   "tag": "RD-24",
+   "n": 24,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/RD-24.txt"
+    ],
+    "exit": 0,
+    "wall_s": 79.21,
+    "peak_tree_rss_kib": 3617500,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 12,
+    "total": 12,
+    "agree": 12,
+    "disagree": []
+   },
+   "eval_seconds": 75.499371877,
+   "queries_per_s": 0.159
+  },
+  {
+   "tag": "SI-32",
+   "n": 32,
+   "meta": {
+    "cmd": [
+     "lake",
+     "env",
+     "lean",
+     "--run",
+     "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+     "/home/claude/build/s8p0-inst/SI-32.txt"
+    ],
+    "exit": 1,
+    "wall_s": 24.65,
+    "peak_tree_rss_kib": 3618108,
+    "killed_reason": null,
+    "timeout_s": 120.0,
+    "cap_kib": 2097152,
+    "baseline_kib": 3569572
+   },
+   "checks": {
+    "answered": 0,
+    "total": 12,
+    "agree": 0,
+    "disagree": []
+   },
+   "eval_seconds": 0.0,
+   "queries_per_s": null
+  }
+ ]
+}

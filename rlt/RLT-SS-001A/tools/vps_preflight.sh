@@ -4,6 +4,7 @@
 # Usage: bash vps_preflight.sh [BUILD_DIR] > preflight.txt     (BUILD_DIR defaults to $HOME)
 set -u
 dir=${1:-$HOME}
+PATH=$HOME/.elan/bin:$HOME/.cargo/bin:$PATH   # this process only; nothing is written
 echo "# RLT-SS-001A VPS preflight  $(date -u +%FT%TZ)  host=$(hostname)"
 echo "## system";   uname -srvmo; nproc; grep -m1 'model name' /proc/cpuinfo
 echo "## memory";   grep -E '^(MemTotal|MemAvailable|SwapTotal|SwapFree):' /proc/meminfo
@@ -13,10 +14,12 @@ echo "## disk ($dir)"; df -B1 --output=source,fstype,size,used,avail,target "$di
 avail=$(df -B1 --output=avail "$dir" | tail -1)
 reserve=$((20*1024*1024*1024)); floor=$((10*1024*1024*1024))
 echo "avail_bytes=$avail  usable_above_20GB_reserve=$((avail-reserve))  usable_above_10GB_floor=$((avail-floor))"
-echo "## inodes";   df -i --output=iavail "$dir" | tail -1
+echo "## inodes";   df -i "$dir" | tail -1
 echo "## existing Lean/Rust state (sizes only)"
 for p in "$HOME/.elan" "$HOME/.cache/mathlib" "$HOME/.cargo" "$HOME/.rustup"; do [ -e "$p" ] && du -sb "$p" 2>/dev/null; done
 echo "## tools"
-for t in git python3 curl zstd gcc cargo rustc elan lean lake; do printf '%s: ' "$t"; command -v "$t" >/dev/null && { "$t" --version 2>/dev/null | head -1; } || echo absent; done
+for t in git python3 curl zstd gcc cargo rustc elan lean lake; do
+  if command -v "$t" >/dev/null; then v=$("$t" --version 2>/dev/null | head -1); echo "$t: ${v:-present; --version failed (e.g. no default toolchain)}"; else echo "$t: absent"; fi
+done
 echo "## load"; cat /proc/loadavg
 echo "## note: compare with evidence/S3 peak RSS and disk figures before requesting a storage budget"

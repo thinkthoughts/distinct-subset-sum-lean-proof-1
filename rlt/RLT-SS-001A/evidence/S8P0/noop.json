@@ -1,0 +1,16 @@
+{
+ "cmd": [
+  "lake",
+  "env",
+  "lean",
+  "--run",
+  "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Noop.lean"
+ ],
+ "exit": 0,
+ "wall_s": 2.77,
+ "peak_tree_rss_kib": 3569572,
+ "killed_reason": null,
+ "timeout_s": 300.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

@@ -1,0 +1,4 @@
+6510971784	/home/claude/build/copyA
+6510971784	/home/claude/build/copyB
+406898717	/root/.cache/mathlib
+2731995147	/root/.elan

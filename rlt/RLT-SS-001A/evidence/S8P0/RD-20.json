@@ -1,0 +1,17 @@
+{
+ "cmd": [
+  "lake",
+  "env",
+  "lean",
+  "--run",
+  "/home/claude/distinct-subset-sum-lean-proof-1/rlt/RLT-SS-001A/tools/s8p0/Pilot.lean",
+  "/home/claude/build/s8p0-inst/RD-20.txt"
+ ],
+ "exit": 0,
+ "wall_s": 40.73,
+ "peak_tree_rss_kib": 3601788,
+ "killed_reason": null,
+ "timeout_s": 120.0,
+ "cap_kib": 2097152,
+ "baseline_kib": 3569572
+}

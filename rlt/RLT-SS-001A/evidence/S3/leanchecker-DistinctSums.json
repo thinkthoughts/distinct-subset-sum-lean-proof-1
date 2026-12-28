@@ -1,0 +1,15 @@
+{
+ "cmd": [
+  "lake",
+  "env",
+  "leanchecker",
+  "DistinctSums"
+ ],
+ "exit": 0,
+ "wall_s": 24.4,
+ "peak_tree_rss_kib": 3209532,
+ "killed_reason": null,
+ "timeout_s": 3600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

@@ -1,0 +1,13 @@
+{
+ "cmd": [
+  "/home/claude/build/xtools/nanoda_lib/target/release/nanoda_bin",
+  "/home/claude/build/nanoda-solver.json"
+ ],
+ "exit": 101,
+ "wall_s": 2.51,
+ "peak_tree_rss_kib": 219880,
+ "killed_reason": null,
+ "timeout_s": 7200.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

@@ -1,0 +1,4 @@
+'RLT.SS001A.Supplement.weight_testBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.SS001A.Supplement.selected_weight_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.SS001A.Supplement.solve_draft_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

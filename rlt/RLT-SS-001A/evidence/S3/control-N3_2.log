@@ -1,0 +1,19 @@
+/home/claude/build/controls/N3_2/DistinctSums.lean:8015:4: error: 'change' tactic failed, pattern
+  (∀ (k : ℕ),
+      Option.map (packExactWitness s) (solveDraftExact weights target).1 = some k →
+        k < 2 ^ weights.length ∧ selectedWeight weights k = target) ∧
+    (Option.map (packExactWitness s) (solveDraftExact weights target).1 = none ↔
+      ¬∃ k < 2 ^ weights.length, selectedWeight weights k = target)
+is not definitionally equal to target
+  (∀ (k : ℕ),
+      Option.map (packExactWitness (buildDraftSplit weights).1) (solveDraftExact weights target).1 = some k →
+        2 ^ weights.length < k ∧ selectedWeight weights k = target) ∧
+    (Option.map (packExactWitness (buildDraftSplit weights).1) (solveDraftExact weights target).1 = none ↔
+      ¬∃ k < 2 ^ weights.length, selectedWeight weights k = target)
+/home/claude/build/controls/N3_2/DistinctSums.lean:8040:6: error: Type mismatch: After simplification, term
+  And.imp id (fun h => Eq.trans (Eq.symm h) (beq_iff_eq.mp hkey)) ((binary_records_correct weights key mask).mp hrow)
+ has type
+  mask < 2 ^ weights.length ∧ selectedWeight weights mask = target
+but is expected to have type
+  2 ^ weights.length < mask ∧ selectedWeight weights mask = target
+exit=1

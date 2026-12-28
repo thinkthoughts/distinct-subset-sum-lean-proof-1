@@ -1,0 +1,18 @@
+{
+ "cmd": [
+  "/home/claude/build/xtools/oxilean/target/release/oxilean-verify",
+  "--quiet",
+  "--limits",
+  "corpus",
+  "--json",
+  "rlt/RLT-SS-001A/evidence/S4-CONTROLS/N4_3-oxilean-report.json",
+  "/home/claude/build/solver.eqfirst.corrupt.export"
+ ],
+ "exit": 1,
+ "wall_s": 48.8,
+ "peak_tree_rss_kib": 538364,
+ "killed_reason": null,
+ "timeout_s": 7200.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}

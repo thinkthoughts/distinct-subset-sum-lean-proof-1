@@ -1,0 +1,3 @@
+'rlt_n41' depends on axioms: [rlt_planted_axiom]
+'rlt_n42' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+exit=0

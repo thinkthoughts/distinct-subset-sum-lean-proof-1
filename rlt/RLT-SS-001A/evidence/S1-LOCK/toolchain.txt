@@ -1,0 +1,12 @@
+elan: elan 4.1.2 (58e8d545e 2025-05-26)
+lean: Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+lake: Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)
+cadical
+clang
+lake
+ld.lld
+lean
+leanc
+leanchecker
+leanmake
+llvm-ar

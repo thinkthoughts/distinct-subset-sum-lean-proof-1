@@ -1,0 +1,19 @@
+{
+ "cmd": [
+  "lake",
+  "env",
+  "lean",
+  "-DwarningAsError=true",
+  "--root=/home/claude/build/supp",
+  "-o",
+  "/home/claude/build/supp/Uniqueness.olean",
+  "/home/claude/build/supp/Uniqueness.lean"
+ ],
+ "exit": 0,
+ "wall_s": 4.53,
+ "peak_tree_rss_kib": 3576900,
+ "killed_reason": null,
+ "timeout_s": 600.0,
+ "cap_kib": null,
+ "baseline_kib": 0
+}
