@@ -1,0 +1,75 @@
+{
+  "registration_id": "RLT-SS-001A",
+  "title": "Independent Verification of Jesus Salas's Deterministic Distinct Subset Sum Algorithm (arXiv:2612.13445v1)",
+  "registered": "2026-12-28",
+  "registrant": "Dan Hawkley (thinkthoughts)",
+  "status": "REGISTERED_AWAITING_APPROVAL",
+  "repository": "thinkthoughts/distinct-subset-sum-lean-proof-1",
+  "branch": "rlt-ss-001a",
+  "upstream": {
+    "repository": "jesus-p-salas/distinct-subset-sum-lean-proof-1",
+    "base_commit": "142302de9ce6f3c7ad69f348bb17d4f00057c064",
+    "manifest": "UPSTREAM-MANIFEST.sha256",
+    "tracked_files": 53
+  },
+  "paper": {
+    "arxiv_id": "2612.13445",
+    "version": "v1",
+    "pdf_sha256": "PENDING_S1"
+  },
+  "dependencies_declared": {
+    "solver_toolchain": "leanprover/lean4:v4.28.0",
+    "solver_mathlib": {"input_rev": "v4.28.0", "rev": "8f9d9cff6bd728b17a24e163c9402775d9e6a365"},
+    "bridge_toolchain": "Lean 4.34.1 (resolved via upstream multiplication project, PENDING_S1)",
+    "multiplication_proof": {"repository": "platypii/integer-mult-bounds-lean", "rev": "94b7e77e6710fe394b1a603a8f940f2f08928f45"},
+    "experiments": ["Python 3 stdlib", ".NET 9 SDK"]
+  },
+  "layers": {
+    "L1": "mathematical correctness",
+    "L2": "formal proof validity",
+    "L3": "specification correspondence",
+    "L4": "resource accounting",
+    "L5": "machine execution"
+  },
+  "fixed_non_claims": [
+    "unrestricted Subset Sum (colliding subset sums)",
+    "native machine-level performance as an asymptotic fact",
+    "P vs NP, ETH or lower bounds",
+    "novelty or priority",
+    "mathematical content of the external multiplication proof"
+  ],
+  "claims": [
+    {"id": "C1", "anchor": "DistinctSums.Executable.solve_draft_spec", "file": "Lean/DistinctSums.lean", "line": 8000},
+    {"id": "C2", "anchor": "solveDraft / selectedWeight / packExactWitness", "file": "Lean/DistinctSums.lean"},
+    {"id": "C3", "anchor": "DistinctSums.Distinct", "file": "Lean/DistinctSums.lean", "line": 153},
+    {"id": "C4", "anchor": "DistinctSums.Executable.solve_draft_counted_exponential", "file": "Lean/DistinctSums.lean", "line": 8381},
+    {"id": "C5", "anchor": "DistinctSums.Executable.BitRAM.run_draft_ram_value", "file": "Lean/DistinctSums.lean", "line": 9659},
+    {"id": "C6", "anchor": "run_draft_ram_charges / draft_accounts_eq", "file": "Lean/DistinctSums.lean"},
+    {"id": "C7", "anchor": "AlteaLeanBridge.upstream_word_solver_exponent (+ indexed, measured variants)", "file": "LeanBridge/UpstreamProof.lean", "line": 53},
+    {"id": "C8", "anchor": "#print axioms", "file": "LeanBridge/UpstreamProof.lean, LeanBridge/Audit.lean"},
+    {"id": "C9", "anchor": "AlteaLeanBridge.retuned_karatsuba_numbers", "file": "LeanBridge/RetunedKaratsuba.lean"},
+    {"id": "C10", "anchor": "pilot ledgers", "file": "experiments/Evidence/"}
+  ],
+  "preliminary_observations": ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11","P12","P13"],
+  "stages": [
+    {"id": "S1", "name": "Freeze upstream commits, dependencies, toolchains and paper version", "layers": ["L2","L3"], "criteria": ["A1.1","A1.2","A1.3"], "negative_controls": ["N1.1"], "builds": false, "status": "BLOCKED_APPROVAL"},
+    {"id": "S2", "name": "Map paper claims to exact Lean declarations and assumptions", "layers": ["L3"], "criteria": ["A2.1","A2.2","A2.3"], "negative_controls": ["N2.1","N2.2"], "builds": false, "status": "BLOCKED_APPROVAL"},
+    {"id": "S3", "name": "Independently replay the solver and arithmetic bridge", "layers": ["L2"], "criteria": ["A3.1","A3.2","A3.3"], "negative_controls": ["N3.1","N3.2"], "builds": true, "status": "BLOCKED_APPROVAL"},
+    {"id": "S4", "name": "Transitive axiom inventories and OxiLean/Nanoda verification", "layers": ["L2"], "criteria": ["A4.1","A4.2","A4.3"], "negative_controls": ["N4.1","N4.2","N4.3"], "builds": true, "no_checker_substitution": true, "status": "BLOCKED_APPROVAL"},
+    {"id": "S5", "name": "Audit YES/NO correctness, witness reconstruction and the distinct-subset-sums precondition", "layers": ["L1","L3"], "criteria": ["A5.1","A5.2"], "negative_controls": ["N5.1"], "builds": false, "status": "BLOCKED_APPROVAL"},
+    {"id": "S6", "name": "Independently verify the numerical exponent and rounding bounds", "layers": ["L1","L2"], "criteria": ["A6.1","A6.2","A6.3"], "negative_controls": ["N6.1","N6.2"], "builds": false, "status": "BLOCKED_APPROVAL"},
+    {"id": "S7", "name": "Executable algorithm vs operation counters, arithmetic tariffs and claimed runtime", "layers": ["L4"], "criteria": ["A7.1","A7.2","A7.3"], "negative_controls": ["N7.1","N7.2"], "builds": true, "status": "BLOCKED_APPROVAL"},
+    {"id": "S8", "name": "Exhaustive small-instance tests, independent baselines and planted-fault controls", "layers": ["L5"], "criteria": ["A8.1","A8.2","A8.3","A8.4"], "families": ["E1","E2","E3","E4","E5"], "baselines": ["B1","B2","B3"], "planted_faults": ["F1","F2","F3","F4","F5"], "builds": true, "status": "BLOCKED_APPROVAL"},
+    {"id": "S9", "name": "Independent VPS acceptance procedures and sealed evidence", "layers": ["L2","L4","L5"], "criteria": ["A9.1","A9.2","A9.3"], "builds": true, "status": "BLOCKED_APPROVAL"}
+  ],
+  "verdicts": ["VERIFIED_IN_SCOPE","CONTRADICTED","INCOMPLETE","UNSUPPORTED","RESOURCE_EXHAUSTED","NOT_APPLICABLE","BLOCKED"],
+  "correspondence_verdicts": ["FAITHFUL","FAITHFUL_IN_PART","UNFAITHFUL","DISPUTED","UNREVIEWED"],
+  "proposed_budgets": {
+    "S3_solver": {"wall": "1h", "ram_gib": 16},
+    "S3_bridge_full": {"wall": "6h", "ram_gib": 26, "disk_gb": 40, "storage_approval_required": true},
+    "S4_per_backend": {"wall": "2h", "ram_gib": 16, "per_declaration_timeout": "30m"},
+    "S8_total": {"wall": "2h", "per_run": "120s / 2GiB"},
+    "evidence_cap_gb": 2
+  },
+  "suggested_order": ["S1","S2","S6","S5","S3","S4","S7","S8","S9"]
+}
