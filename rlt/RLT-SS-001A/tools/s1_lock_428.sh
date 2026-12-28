@@ -14,10 +14,16 @@ curl -sSL --fail -o elan.tar.gz https://github.com/leanprover/elan/releases/down
 sha256sum lean-4.28.0-linux.tar.zst elan.tar.gz > "$out/downloads.sha256"
 if [[ ! -x $HOME/.elan/bin/elan ]]; then tar -xzf elan.tar.gz && ./elan-init -y --default-toolchain none; fi
 export PATH=$HOME/.elan/bin:$PATH
-elan toolchain install leanprover/lean4:v4.28.0          # fetch 2, via elan
-mkdir -p tarball && tar --zstd -xf lean-4.28.0-linux.tar.zst -C tarball
+# fetch 2: independent download via the releases.lean-lang.org URL (elan's own installer needs
+# api.github.com, which this network blocks; CORRECTION-002-02), installed as elan's toolchain dir
+curl -sSL --fail -o lean-4.28.0-linux.fetch2.tar.zst https://releases.lean-lang.org/lean4/v4.28.0/lean-4.28.0-linux.tar.zst
+sha256sum lean-4.28.0-linux.fetch2.tar.zst >> "$out/downloads.sha256"
+cmp lean-4.28.0-linux.tar.zst lean-4.28.0-linux.fetch2.tar.zst && echo SAME > "$out/toolchain-tarball-dual-fetch.txt" || echo DIFFERENT > "$out/toolchain-tarball-dual-fetch.txt"
+mkdir -p tarball fetch2 && tar --zstd -xf lean-4.28.0-linux.tar.zst -C tarball && tar --zstd -xf lean-4.28.0-linux.fetch2.tar.zst -C fetch2
+tc=$HOME/.elan/toolchains/leanprover--lean4---v4.28.0
+rm -rf "$tc" && mkdir -p "$HOME/.elan/toolchains" && cp -a fetch2/lean-4.28.0-linux "$tc"
 tbin=$(ls -d tarball/lean-4.28.0-linux)/bin
-ebin=$(dirname "$(elan which lean --toolchain leanprover/lean4:v4.28.0 2>/dev/null || echo "$HOME/.elan/toolchains/leanprover--lean4---v4.28.0/bin/lean")")
+ebin=$tc/bin
 { echo "elan: $(elan --version)"; echo "lean: $("$ebin/lean" --version)"; echo "lake: $("$ebin/lake" --version)";
   ls "$ebin"; } > "$out/toolchain.txt"
 ( cd "$tbin" && sha256sum lean lake leanchecker 2>/dev/null || sha256sum lean lake ) > "$out/toolchain-tarball-bins.sha256"
