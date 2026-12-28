@@ -1,0 +1,22 @@
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           7           0           0           7
+Swap:              0           0           0
+2
+/dev/vda        252G   13G   61G  18% /
+/root/.cargo/bin/cargo
+/root/.cargo/bin/rustc
+/usr/bin/gcc
+/usr/local/bin/python3
+https://github.com/leanprover/elan/releases 403
+https://releases.lean-lang.org/ 302
+https://lakecache.blob.core.windows.net/mathlib4/ 404
+https://mathlib4.lean-cache.cloud/ 404
+https://static.rust-lang.org/rustup/dist/ 404
+https://index.crates.io/config.json 200
+https://crates.io/ 403
+https://objects.githubusercontent.com/ 404
+https://release-assets.githubusercontent.com/ 404
+https://github.com/leanprover/lean4/releases/download/v4.28.0/lean-4.28.0-linux.tar.zst 206 https://release-assets.githubusercontent.com/github-production-release-asset/129571436/ffaa0b4d-d027-45cb-b2c8-b082597a9d8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T18%3A40%3A30Z&rscd=attachment%3B+filename%3Dlean-4.28.0-linux.tar.zst&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T17%3A39%3A46Z&ske=2026-12-28T18%3A40%3A30Z&sks=b&skv=2018-11-09&sig=L5STdFPJ%2FNoMgFNRR9vx6DNBzC5OKiWRNmHYM4ijQ9E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ4Mzc5NiwibmJmIjoxNzk4NDgwMTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eGJAnD3faFPrxEHfmhjjUK8-RuLqWFlh77sm7C7RXs0&response-content-disposition=attachment%3B%20filename%3Dlean-4.28.0-linux.tar.zst&response-content-type=application%2Foctet-stream
+https://releases.lean-lang.org/lean4/v4.28.0/lean-4.28.0-linux.tar.zst 206 https://release-assets.githubusercontent.com/github-production-release-asset/129571436/ffaa0b4d-d027-45cb-b2c8-b082597a9d8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T18%3A42%3A14Z&rscd=attachment%3B+filename%3Dlean-4.28.0-linux.tar.zst&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T17%3A41%3A40Z&ske=2026-12-28T18%3A42%3A14Z&sks=b&skv=2018-11-09&sig=06vqAGF8f3EMCDFP0squi%2BBlGoXC7AI%2F%2FO758OSCT%2BM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ4MzkxMCwibmJmIjoxNzk4NDgwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s0CjhAsfO46WyQ8rdl9dv-kAQ0EWg7IrlOGaG5fowCk&response-content-disposition=attachment%3B%20filename%3Dlean-4.28.0-linux.tar.zst&response-content-type=application%2Foctet-stream
+https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh 206 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz 206 https://release-assets.githubusercontent.com/github-production-release-asset/128052474/1ed74d07-be3b-45de-8509-ada4de88f33e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-28T18%3A44%3A06Z&rscd=attachment%3B+filename%3Delan-x86_64-unknown-linux-gnu.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-28T17%3A44%3A00Z&ske=2026-12-28T18%3A44%3A06Z&sks=b&skv=2018-11-09&sig=hC4mn7%2FOo2WSNbBZiXps0GyMoKLURoHYKI5zgep6gqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODQ4MDYxMSwibmJmIjoxNzk4NDgwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9lkt97NQATH8aYZuUas8NiueHL59I_78-6yGQUaZDA8&response-content-disposition=attachment%3B%20filename%3Delan-x86_64-unknown-linux-gnu.tar.gz&response-content-type=application%2Foctet-stream

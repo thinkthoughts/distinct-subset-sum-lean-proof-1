@@ -1,0 +1,13 @@
+-- RLT-SS-001A supplemental statements (sealed; proofs may change, statements may not).
+-- Namespace RLT.SS001A.Supplement; opens DistinctSums DistinctSums.Executable.
+theorem weight_testBit (weights : List ℤ) (k : ℕ) :
+    weight (fun i : Fin weights.length => weights[i]) (fun i => k.testBit i.val) =
+      selectedWeight weights k
+theorem selected_weight_injective (weights : List ℤ)
+    (distinct : Distinct (fun i : Fin weights.length => weights[i]))
+    {k k' : ℕ} (hk : k < 2^weights.length) (hk' : k' < 2^weights.length)
+    (h : selectedWeight weights k = selectedWeight weights k') : k = k'
+theorem solve_draft_unique (weights : List ℤ) (target : ℤ)
+    (distinct : Distinct (fun i : Fin weights.length => weights[i])) (k : ℕ)
+    (hk : solveDraft weights target = some k) :
+    ∀ k' < 2^weights.length, selectedWeight weights k' = target → k' = k
