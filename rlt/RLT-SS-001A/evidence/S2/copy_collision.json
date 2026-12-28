@@ -1,0 +1,23 @@
+{
+  "bridge_files": [
+    "Audit.lean",
+    "BinaryTransport.lean",
+    "IndexedMachine.lean",
+    "RetunedKaratsuba.lean",
+    "StackStock.lean",
+    "SymbolCodes.lean",
+    "TapeAdapter.lean",
+    "TapeCost.lean",
+    "UpstreamBoundary.lean",
+    "UpstreamProof.lean",
+    "WidthBudget.lean",
+    "WordBank.lean",
+    "WordIO.lean",
+    "WordLine.lean",
+    "WordMachine.lean",
+    "WordMultiplier.lean",
+    "WordStack.lean",
+    "WordTransport.lean"
+  ],
+  "collides_with_ported": []
+}

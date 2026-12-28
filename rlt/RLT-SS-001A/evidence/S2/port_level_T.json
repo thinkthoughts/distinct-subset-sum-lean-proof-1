@@ -1,0 +1,219 @@
+{
+  "replacements": [
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 15,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 887,
+      "decl_kind": "theorem",
+      "decl_name": "bounded_prime_certificate",
+      "decl_line": 877,
+      "changed_old": "simpa [Nat.clog_pow _ _ (by decide : 1 < 2), a] using Nat.clog_mono_right 2 hx",
+      "changed_new": "have hh := Nat.clog_mono_right 2 hx\n    rw [show Nat.clog 2 (2^12)=12 by decide] at hh\n    exact hh",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 17,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 7057,
+      "decl_kind": "theorem",
+      "decl_name": "prime_window_depth_contract",
+      "decl_line": 7047,
+      "changed_old": "simpa [a,Nat.clog_pow _ _ (by decide : 1<(2:ℕ))] using Nat.clog_mono_right 2 hx",
+      "changed_new": "have hh := Nat.clog_mono_right 2 hx\n    rw [show Nat.clog 2 (2^12)=12 by decide] at hh\n    exact hh",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 19,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 2193,
+      "decl_kind": "theorem",
+      "decl_name": "residue_bucket_join_rows",
+      "decl_line": 2174,
+      "changed_old": "dsimp only\n  ",
+      "changed_new": "",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 21,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 3090,
+      "decl_kind": "theorem",
+      "decl_name": "executable_bucket_runtime_envelope",
+      "decl_line": 3032,
+      "changed_old": "\n  unfold overhead c\n  ring",
+      "changed_new": " <;> first | rfl | (unfold overhead c; ring)",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 23,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 3344,
+      "decl_kind": "theorem",
+      "decl_name": "packed_operands_fit",
+      "decl_line": 3331,
+      "changed_old": "dsimp only\n  ",
+      "changed_new": "",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 25,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 3727,
+      "decl_kind": "theorem",
+      "decl_name": "packed_bucket_runtime_envelope",
+      "decl_line": 3641,
+      "changed_old": "\n  unfold runPackedBuckets dense hist\n  ring",
+      "changed_new": " <;> first | rfl | (unfold runPackedBuckets dense hist; ring)",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 27,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 4837,
+      "decl_kind": "theorem",
+      "decl_name": "packed_right_mem",
+      "decl_line": 4829,
+      "changed_old": "",
+      "changed_new": ",ExactSplit.bucket",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 29,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 6103,
+      "decl_kind": "theorem",
+      "decl_name": "natural_bits_le",
+      "decl_line": 6100,
+      "changed_old": "",
+      "changed_new": "Nat.succ_le_of_lt ",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 30,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 6162,
+      "decl_kind": "theorem",
+      "decl_name": "product_tree_facts",
+      "decl_line": 6156,
+      "changed_old": "",
+      "changed_new": ",ProductTree.valid",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 32,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 6350,
+      "decl_kind": "theorem",
+      "decl_name": "sieve_marks_length",
+      "decl_line": 6342,
+      "changed_old": "dsimp only; ",
+      "changed_new": "",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 34,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 6935,
+      "decl_kind": "theorem",
+      "decl_name": "valuation_work_charge",
+      "decl_line": 6916,
+      "changed_old": "dsimp only\n  ",
+      "changed_new": "",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 36,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 7903,
+      "decl_kind": "theorem",
+      "decl_name": "pack_exact_witness_inj",
+      "decl_line": 7895,
+      "changed_old": "dsimp only at hh\n    ",
+      "changed_new": "",
+      "inside_proof_body": true
+    },
+    {
+      "file": "DistinctSums.lean",
+      "script_line": 38,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 8956,
+      "decl_kind": "theorem",
+      "decl_name": "remainder_run_refines",
+      "decl_line": 8947,
+      "changed_old": "",
+      "changed_new": "Nat.succ_le_of_lt ",
+      "inside_proof_body": true
+    },
+    {
+      "file": "Arithmetic.lean",
+      "script_line": 43,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 23,
+      "decl_kind": "theorem",
+      "decl_name": "bits_le_of_fit",
+      "decl_line": 21,
+      "changed_old": "",
+      "changed_new": "Nat.succ_le_of_lt ",
+      "inside_proof_body": true
+    },
+    {
+      "file": "Arithmetic.lean",
+      "script_line": 44,
+      "occurrences": 1,
+      "status": "APPLIED",
+      "original_line": 659,
+      "decl_kind": "theorem",
+      "decl_name": "karatsuba_tariff_mono",
+      "decl_line": 654,
+      "changed_old": "  decide\n",
+      "changed_new": "",
+      "inside_proof_body": true
+    }
+  ],
+  "replacement_counts": {
+    "DistinctSums": 13,
+    "Arithmetic": 2
+  },
+  "level_T": {
+    "DistinctSums.lean": {
+      "declarations_compared": 702,
+      "non_proof_or_header_differences": []
+    },
+    "Arithmetic.lean": {
+      "declarations_compared": 75,
+      "non_proof_or_header_differences": []
+    }
+  },
+  "level_E": "UNASSESSED (deferred to S3/S4)",
+  "level_D": "UNASSESSED (deferred to S4)",
+  "bridge_flags_observed_in_check_sh": {
+    "ported_modules": "-Dlinter.deprecated=false, no -DwarningAsError",
+    "bridge_modules": "-DwarningAsError=true"
+  }
+}

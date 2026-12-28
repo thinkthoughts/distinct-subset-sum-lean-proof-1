@@ -1,0 +1,306 @@
+{
+  "Lean/Arithmetic.lean": {},
+  "Lean/DistinctSums.lean": {
+    "set_option": [
+      [
+        1405,
+        "set_option maxRecDepth"
+      ],
+      [
+        1406,
+        "set_option maxHeartbeats"
+      ],
+      [
+        1407,
+        "set_option exponentiation.threshold"
+      ],
+      [
+        1420,
+        "set_option exponentiation.threshold"
+      ],
+      [
+        8157,
+        "set_option maxHeartbeats"
+      ]
+    ],
+    "termination_by": [
+      [
+        3746,
+        "termination_by"
+      ],
+      [
+        3766,
+        "termination_by"
+      ]
+    ],
+    "noncomputable": 3
+  },
+  "LeanBridge/Audit.lean": {
+    "print_axioms": [
+      [
+        141,
+        "#print axioms execute_exact"
+      ],
+      [
+        142,
+        "#print axioms tape_run_exact"
+      ],
+      [
+        143,
+        "#print axioms transition_commands"
+      ],
+      [
+        144,
+        "#print axioms step_finite_symbols"
+      ],
+      [
+        145,
+        "#print axioms stack_addresses_fit"
+      ],
+      [
+        146,
+        "#print axioms tape_tariff_bound"
+      ],
+      [
+        147,
+        "#print axioms capacity_bits_bound"
+      ],
+      [
+        148,
+        "#print axioms tape_solver_exponent"
+      ],
+      [
+        149,
+        "#print axioms indexed_tape_solver_exponent"
+      ],
+      [
+        150,
+        "#print axioms push_word_spec"
+      ],
+      [
+        151,
+        "#print axioms pop_word_spec"
+      ],
+      [
+        152,
+        "#print axioms peek_word_spec"
+      ],
+      [
+        153,
+        "#print axioms stack_words_cost"
+      ],
+      [
+        154,
+        "#print axioms region_address_injective"
+      ],
+      [
+        155,
+        "#print axioms callback_load_spec"
+      ],
+      [
+        156,
+        "#print axioms replay_line_exact"
+      ],
+      [
+        157,
+        "#print axioms replay_exact"
+      ],
+      [
+        158,
+        "#print axioms load_binary_exact"
+      ],
+      [
+        159,
+        "#print axioms read_binary_exact"
+      ],
+      [
+        160,
+        "#print axioms run_binary_exact"
+      ],
+      [
+        161,
+        "#print axioms transfer_word_memory"
+      ],
+      [
+        162,
+        "#print axioms word_stack_push"
+      ],
+      [
+        163,
+        "#print axioms word_stack_pop"
+      ],
+      [
+        164,
+        "#print axioms word_stack_peek"
+      ],
+      [
+        165,
+        "#print axioms guarded_word_stack_read"
+      ],
+      [
+        166,
+        "#print axioms push_slot_memory"
+      ],
+      [
+        167,
+        "#print axioms copy_buffer_exact"
+      ],
+      [
+        168,
+        "#print axioms stack_codes_exist"
+      ],
+      [
+        169,
+        "#print axioms finite_line_semantics"
+      ],
+      [
+        170,
+        "#print axioms finite_machine_preserves_steps"
+      ],
+      [
+        171,
+        "#print axioms select_coded_label"
+      ],
+      [
+        172,
+        "#print axioms dispatch_slot_exact"
+      ],
+      [
+        173,
+        "#print axioms access_slot_exact"
+      ],
+      [
+        174,
+        "#print axioms reachable_line_fits"
+      ],
+      [
+        175,
+        "#print axioms canonical_buffer_bit"
+      ],
+      [
+        176,
+        "#print axioms compile_line_exact"
+      ],
+      [
+        177,
+        "#print axioms run_compiled_exact"
+      ],
+      [
+        178,
+        "#print axioms run_word_io_exact"
+      ],
+      [
+        179,
+        "#print axioms load_input_cells_exact"
+      ],
+      [
+        180,
+        "#print axioms run_word_from_buffer_exact"
+      ],
+      [
+        181,
+        "#print axioms read_output_into_exact"
+      ],
+      [
+        182,
+        "#print axioms word_multiply_exact"
+      ],
+      [
+        183,
+        "#print axioms word_multiply_from_buffer_exact"
+      ],
+      [
+        184,
+        "#print axioms word_backend_exists"
+      ],
+      [
+        185,
+        "#print axioms word_solver_exponent"
+      ],
+      [
+        186,
+        "#print axioms retuned_karatsuba_numbers"
+      ],
+      [
+        187,
+        "#print axioms rounded_retuned_karatsuba_budget"
+      ],
+      [
+        188,
+        "#print axioms stage_width_charge"
+      ],
+      [
+        189,
+        "#print axioms binary_multiplier_bounded"
+      ],
+      [
+        190,
+        "#print axioms measured_binary_solver_exponent"
+      ]
+    ]
+  },
+  "LeanBridge/BinaryTransport.lean": {
+    "noncomputable": 1
+  },
+  "LeanBridge/IndexedMachine.lean": {},
+  "LeanBridge/RetunedKaratsuba.lean": {
+    "noncomputable": 1
+  },
+  "LeanBridge/StackStock.lean": {
+    "set_option": [
+      [
+        11,
+        "set_option linter.style.haveILetI"
+      ]
+    ],
+    "noncomputable": 3
+  },
+  "LeanBridge/SymbolCodes.lean": {
+    "noncomputable": 5
+  },
+  "LeanBridge/TapeAdapter.lean": {
+    "termination_by": [
+      [
+        79,
+        "termination_by"
+      ]
+    ],
+    "decreasing_by": [
+      [
+        80,
+        "decreasing_by"
+      ]
+    ],
+    "noncomputable": 1
+  },
+  "LeanBridge/TapeCost.lean": {},
+  "LeanBridge/UpstreamBoundary.lean": {},
+  "LeanBridge/UpstreamProof.lean": {
+    "print_axioms": [
+      [
+        28,
+        "#print axioms upstream_indexed_solver_exponent"
+      ],
+      [
+        50,
+        "#print axioms upstream_measured_solver_exponent"
+      ],
+      [
+        71,
+        "#print axioms upstream_word_solver_exponent"
+      ]
+    ]
+  },
+  "LeanBridge/WidthBudget.lean": {},
+  "LeanBridge/WordBank.lean": {},
+  "LeanBridge/WordIO.lean": {},
+  "LeanBridge/WordLine.lean": {},
+  "LeanBridge/WordMachine.lean": {
+    "noncomputable": 5
+  },
+  "LeanBridge/WordMultiplier.lean": {
+    "noncomputable": 3
+  },
+  "LeanBridge/WordStack.lean": {},
+  "LeanBridge/WordTransport.lean": {}
+}

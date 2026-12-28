@@ -1,0 +1,200 @@
+[
+  {
+    "claim": "C1",
+    "file": "Lean/DistinctSums.lean",
+    "name": "solve_draft_spec",
+    "kind": "theorem",
+    "line": 8000,
+    "occurrences": 1,
+    "statement_text": "theorem solve_draft_spec (weights : List ℤ) (target : ℤ)\n    (distinct : Distinct (fun i : Fin weights.length => weights[i])) :\n    let ans",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C2",
+    "file": "Lean/DistinctSums.lean",
+    "name": "solveDraft",
+    "kind": "def",
+    "line": 7993,
+    "occurrences": 1,
+    "statement_text": "def solveDraft (weights : List ℤ) (target : ℤ) : Option ℕ :=\n  if 17≤weights.length then\n    (solveDraftExact weights target).1.map (packExactWitness (buildDraftSplit weights).1)\n  else\n    (findDraftRow target (binaryRecords weights).1).1.map Prod.snd\n\n/-- Correctness on the original ordered input, including the small-input branch. -/",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C2",
+    "file": "Lean/DistinctSums.lean",
+    "name": "selectedWeight",
+    "kind": "def",
+    "line": 1703,
+    "occurrences": 1,
+    "statement_text": "def selectedWeight : List ℤ → ℕ → ℤ\n  | [],_ => 0\n  | x::xs,k => (if k%2=1 then x else 0)+selectedWeight xs (k/2)\n\n/-- Each executable row has the exact key for its mask, and every\nin-range binary mask occurs. -/",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C2",
+    "file": "Lean/DistinctSums.lean",
+    "name": "packExactWitness",
+    "kind": "def",
+    "line": 7876,
+    "occurrences": 1,
+    "statement_text": "def packExactWitness (s : ExactSplit) (w : ExactWitness) : ℕ :=\n  w.outerLeft+2^s.bucket.leftOuter.length*\n    (w.innerLeft+2^s.bucket.leftInner.length*\n      (w.outerRight+2^s.rightOuterOutside.length*w.innerRight))",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C3",
+    "file": "Lean/DistinctSums.lean",
+    "name": "Distinct",
+    "kind": "def",
+    "line": 153,
+    "occurrences": 1,
+    "statement_text": "def Distinct (w : ι → ℤ) : Prop := Function.Injective (weight w)",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C3",
+    "file": "Lean/DistinctSums.lean",
+    "name": "weight",
+    "kind": "def",
+    "line": 39,
+    "occurrences": 1,
+    "statement_text": "def weight (weights : ι → ℤ) (mask : ι → Bool) : ℤ :=\n  score weights (bit ∘ mask)",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C4",
+    "file": "Lean/DistinctSums.lean",
+    "name": "solve_draft_counted_exponential",
+    "kind": "theorem",
+    "line": 8381,
+    "occurrences": 1,
+    "statement_text": "theorem solve_draft_counted_exponential (weights : List ℤ) (target : ℤ)\n    (distinct : Distinct (fun i : Fin weights.length => weights[i]))\n    (allowance : ℝ) (ha : 0≤allowance) :\n    solveDraftWork weights target allowance ≤\n      (6144*draftOverheadPolynomial weights.length (primeMagnitudeBits weights) allowance*\n        ((weights.length:ℝ)+1)^2+12*(weights.length:ℝ)+262185)*\n        (2:ℝ)^((432838/1000000:ℝ)*weights.length)",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C4",
+    "file": "Lean/DistinctSums.lean",
+    "name": "solveDraftWork",
+    "kind": "def",
+    "line": 8360,
+    "occurrences": 1,
+    "statement_text": "def solveDraftWork (weights : List ℤ) (target : ℤ) (allowance : ℝ) : ℝ :=\n  if 17≤weights.length then\n    draftCountedWork weights target allowance+12*(weights.length:ℝ)+20\n  else\n    let rows := binaryRecords weights\n    (rows.2:ℝ)+(findDraftRow target rows.1).2+weights.length+5",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C4",
+    "file": "Lean/DistinctSums.lean",
+    "name": "exponent_budget",
+    "kind": "theorem",
+    "line": 1423,
+    "occurrences": 1,
+    "statement_text": "theorem exponent_budget :\n    let s",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C4",
+    "file": "Lean/DistinctSums.lean",
+    "name": "rounded_stage_budget",
+    "kind": "theorem",
+    "line": 1447,
+    "occurrences": 1,
+    "statement_text": "theorem rounded_stage_budget (n m j ℓ h E : ℝ)\n    (hn : 0 ≤ n) (hE : 0 ≤ E)\n    (hm : prefixFraction*n-1 ≤ m ∧ m ≤ prefixFraction*n)\n    (hj : radiusFraction*m-1 ≤ j ∧ j ≤ radiusFraction*m)\n    (hh : entropy*m-E ≤ h ∧ h ≤ entropy*m+E)\n    (hℓ : (n-2*m+h+j)/2-1 ≤ ℓ ∧ ℓ ≤ (n-2*m+h+j)/2) :\n    ∀ i, stageLogVolumes n m j ℓ h i ≤ (432838/1000000 : ℝ)*n+2*E+4",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C4",
+    "file": "Lean/DistinctSums.lean",
+    "name": "stageLogVolumes",
+    "kind": "def",
+    "line": 1442,
+    "occurrences": 1,
+    "statement_text": "def stageLogVolumes (n m j ℓ h : ℝ) : Fin 6 → ℝ :=\n  ![m*log2 3, 2*h, m+h, (m+ℓ)/2+1, m/2+j+(n-m-ℓ)/2+1, (n+j-h)/2+2]\n\n/-- Transfer the exponent certificate to finite, rounded parameters.\nHere h is log₂ K, and E bounds the binomial entropy error after rounding. -/",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C5",
+    "file": "Lean/DistinctSums.lean",
+    "name": "run_draft_ram_value",
+    "kind": "theorem",
+    "line": 9659,
+    "occurrences": 1,
+    "statement_text": "theorem run_draft_ram_value (weights : List ℤ) (target : ℤ) :\n    (runDraftRAM weights target).value=solveDraft weights target",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C6",
+    "file": "Lean/DistinctSums.lean",
+    "name": "run_draft_ram_charges",
+    "kind": "theorem",
+    "line": 9666,
+    "occurrences": 1,
+    "statement_text": "theorem run_draft_ram_charges (weights : List ℤ) (target : ℤ) :\n    let trace",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C6",
+    "file": "Lean/DistinctSums.lean",
+    "name": "draft_accounts_eq",
+    "kind": "theorem",
+    "line": 9626,
+    "occurrences": 1,
+    "statement_text": "theorem draft_accounts_eq (weights : List ℤ) (target : ℤ) (allowance : ℝ) :\n    solveDraftWork weights target allowance=\n      (draftAccounts weights target).1+allowance*(draftAccounts weights target).2",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C7",
+    "file": "LeanBridge/UpstreamProof.lean",
+    "name": "upstream_word_solver_exponent",
+    "kind": "theorem",
+    "line": 53,
+    "occurrences": 1,
+    "statement_text": "theorem upstream_word_solver_exponent (W : ℕ) (hW : 1≤W) :\n    ∃ (multiplier : Multiplier) (A : ℕ),\n      multiplier.Bounded (wordMulTariff A) ∧\n      ∀ (weights : List ℤ) (target : ℤ)\n        (distinct : Distinct (fun i : Fin weights.length => weights[i])),\n        let B",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C7",
+    "file": "LeanBridge/UpstreamProof.lean",
+    "name": "upstream_indexed_solver_exponent",
+    "kind": "theorem",
+    "line": 10,
+    "occurrences": 1,
+    "statement_text": "theorem upstream_indexed_solver_exponent\n    (r : SimulationTariff) (W : ℕ) (hW : 1≤W) :\n    ∃ (m : MulMachine upstreamCodec) (C : ℕ),\n      ∀ (weights : List ℤ) (target : ℤ)\n        (distinct : Distinct (fun i : Fin weights.length => weights[i])),\n        let B",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C7",
+    "file": "LeanBridge/UpstreamProof.lean",
+    "name": "upstream_measured_solver_exponent",
+    "kind": "theorem",
+    "line": 32,
+    "occurrences": 1,
+    "statement_text": "theorem upstream_measured_solver_exponent (W : ℕ) (hW : 1≤W) :\n    ∃ (m : MulMachine upstreamCodec) (C : ℕ)\n      (hC : ∀ n, m.time n≤C*((n+1)*bits n)),\n      ∀ (weights : List ℤ) (target : ℤ)\n        (distinct : Distinct (fun i : Fin weights.length => weights[i])),\n        let B",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  },
+  {
+    "claim": "C9",
+    "file": "LeanBridge/RetunedKaratsuba.lean",
+    "name": "retuned_karatsuba_numbers",
+    "kind": "theorem",
+    "line": 22,
+    "occurrences": 1,
+    "statement_text": "theorem retuned_karatsuba_numbers :\n    let a : ℝ",
+    "ai_preliminary_reading": "see S2-REPORT.md",
+    "human_verdict": "UNREVIEWED"
+  }
+]
