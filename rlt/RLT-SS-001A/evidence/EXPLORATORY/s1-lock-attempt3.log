@@ -1,0 +1,6 @@
+tar (child): zstd: Cannot exec: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+cp: cannot stat 'fetch2/lean-4.28.0-linux': No such file or directory
+S1EXIT=1

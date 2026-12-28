@@ -19,7 +19,10 @@ export PATH=$HOME/.elan/bin:$PATH
 curl -sSL --fail -o lean-4.28.0-linux.fetch2.tar.zst https://releases.lean-lang.org/lean4/v4.28.0/lean-4.28.0-linux.tar.zst
 sha256sum lean-4.28.0-linux.fetch2.tar.zst >> "$out/downloads.sha256"
 cmp lean-4.28.0-linux.tar.zst lean-4.28.0-linux.fetch2.tar.zst && echo SAME > "$out/toolchain-tarball-dual-fetch.txt" || echo DIFFERENT > "$out/toolchain-tarball-dual-fetch.txt"
-mkdir -p tarball fetch2 && tar --zstd -xf lean-4.28.0-linux.tar.zst -C tarball && tar --zstd -xf lean-4.28.0-linux.fetch2.tar.zst -C fetch2
+unz() { python3 -I -c "import sys,zstandard; zstandard.ZstdDecompressor().copy_stream(open(sys.argv[1],'rb'),open(sys.argv[2],'wb'))" "$1" "$2"; }  # CORRECTION-002-03
+python3 -I -c "import zstandard; print('zstandard', zstandard.__version__)" >> "$out/downloads.sha256"
+unz lean-4.28.0-linux.tar.zst t1.tar && unz lean-4.28.0-linux.fetch2.tar.zst t2.tar
+mkdir -p tarball fetch2 && tar -xf t1.tar -C tarball && tar -xf t2.tar -C fetch2 && rm -f t1.tar t2.tar
 tc=$HOME/.elan/toolchains/leanprover--lean4---v4.28.0
 rm -rf "$tc" && mkdir -p "$HOME/.elan/toolchains" && cp -a fetch2/lean-4.28.0-linux "$tc"
 tbin=$(ls -d tarball/lean-4.28.0-linux)/bin
