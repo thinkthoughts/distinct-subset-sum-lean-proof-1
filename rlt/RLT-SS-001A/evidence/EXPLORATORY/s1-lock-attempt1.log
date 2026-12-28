@@ -1,0 +1,6 @@
+error: Found argument '-q' which wasn't expected, or isn't valid in this context
+
+USAGE:
+    elan-init -y
+
+For more information try --help

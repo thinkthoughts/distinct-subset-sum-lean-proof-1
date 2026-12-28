@@ -12,7 +12,7 @@ cd -- "$work"
 curl -sSL --fail -o lean-4.28.0-linux.tar.zst https://github.com/leanprover/lean4/releases/download/v4.28.0/lean-4.28.0-linux.tar.zst
 curl -sSL --fail -o elan.tar.gz https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz
 sha256sum lean-4.28.0-linux.tar.zst elan.tar.gz > "$out/downloads.sha256"
-if [[ ! -x $HOME/.elan/bin/elan ]]; then tar -xzf elan.tar.gz && ./elan-init -y -q --default-toolchain none; fi
+if [[ ! -x $HOME/.elan/bin/elan ]]; then tar -xzf elan.tar.gz && ./elan-init -y --default-toolchain none; fi
 export PATH=$HOME/.elan/bin:$PATH
 elan toolchain install leanprover/lean4:v4.28.0          # fetch 2, via elan
 mkdir -p tarball && tar --zstd -xf lean-4.28.0-linux.tar.zst -C tarball
